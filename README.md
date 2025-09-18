@@ -317,10 +317,10 @@ This web app uses Tailwind CSS 4. To customize styles, modify the CSS variables 
 | `AWS_ACCESS_KEY_ID` | AWS S3 access key | If using S3 | - |
 | `AWS_SECRET_ACCESS_KEY` | AWS S3 secret key | If using S3 | - |
 | `AWS_BUCKET` | S3 bucket name | If using S3 | - |
-| `CLOUDFLARE_R2_ACCESS_KEY_ID` | R2 access key | If using R2 | - |
-| `CLOUDFLARE_R2_SECRET_ACCESS_KEY` | R2 secret key | If using R2 | - |
-| `CLOUDFLARE_R2_BUCKET` | R2 bucket name | If using R2 | - |
-| `CLOUDFLARE_R2_ENDPOINT` | R2 endpoint URL | If using R2 | - |
+| `R2_ACCESS_KEY_ID` | R2 access key | If using R2 | - |
+| `R2_SECRET_ACCESS_KEY` | R2 secret key | If using R2 | - |
+| `R2_BUCKET` | R2 bucket name | If using R2 | - |
+| `R2_ENDPOINT` | R2 endpoint URL | If using R2 | - |
 
 ## 🤝 Contributing
 
@@ -363,7 +363,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 🚦 Status
 
-![Build Status](https://img.shields.io/github/actions/workflow/status/converthub-api/starter-kit/tests.yml?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/converthub-api/starter-kit?style=flat-square)
 ![Open Issues](https://img.shields.io/github/issues/converthub-api/starter-kit?style=flat-square)
 
